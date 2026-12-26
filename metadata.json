@@ -1,0 +1,6 @@
+{
+  "name": "Syria GIS Needs Observatory",
+  "description": "Interactive humanitarian GIS dashboard mapping synthetic needs, severity, displacement, and coverage gaps across Syria's 14 governorates in English and Arabic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
